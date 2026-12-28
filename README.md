@@ -1,10 +1,12 @@
-# Chroniken der Aschenkrone
+![Askarn: Crown of Ruin](titel.jpg)
 
-Fantasy-Echtzeitstrategie für Windows: zwei Völker, Helden, Mauern, Zauber und Schlachten allein gegen die KI oder zusammen mit Freunden. Das Spiel ist eine frühe Testversion.
+# Askarn: Crown of Ruin
 
-## [Installer herunterladen](../../releases/latest/download/Chroniken-der-Aschenkrone-Setup.exe)
+Fantasy-Echtzeitstrategie für Windows: drei Völker, Helden, Mauern, Zauber und Schlachten allein gegen die KI oder zusammen mit Freunden. Das Spiel ist eine frühe Testversion.
 
-1. Installer starten und den Ordner bestätigen. Er lädt rund 450 MB und braucht rund 600 MB Platz.
+## [Installer herunterladen](../../releases/latest/download/Askarn-Crown-of-Ruin-Setup.exe)
+
+1. Installer starten und den Ordner bestätigen. Er lädt rund 890 MB und braucht rund 1,1 GB Platz.
 2. Browser und Windows warnen, weil das Spiel nicht signiert ist: im Browser „Behalten“, danach „Weitere Informationen“ und „Trotzdem ausführen“.
 3. Danach hält sich das Spiel selbst aktuell und lädt dafür nur, was sich geändert hat.
 
