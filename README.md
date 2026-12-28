@@ -2,11 +2,11 @@
 
 # Askarn: Crown of Ruin
 
-Fantasy-Echtzeitstrategie für Windows: drei Völker, Helden, Mauern, Zauber und Schlachten allein gegen die KI oder zusammen mit Freunden. Das Spiel ist eine frühe Testversion.
+Fantasy-Echtzeitstrategie für Windows: vier Völker, Helden, Mauern, Zauber und Schlachten allein gegen die KI oder zusammen mit Freunden. Das Spiel ist eine frühe Testversion.
 
 ## [Installer herunterladen](../../releases/latest/download/Askarn-Crown-of-Ruin-Setup.exe)
 
-1. Installer starten und den Ordner bestätigen. Er lädt rund 890 MB und braucht rund 1,1 GB Platz.
+1. Installer starten und den Ordner bestätigen. Er lädt rund 1 GB und braucht rund 1,3 GB Platz.
 2. Browser und Windows warnen, weil das Spiel nicht signiert ist: im Browser „Behalten“, danach „Weitere Informationen“ und „Trotzdem ausführen“.
 3. Danach hält sich das Spiel selbst aktuell und lädt dafür nur, was sich geändert hat.
 
